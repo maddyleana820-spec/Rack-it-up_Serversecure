@@ -1,0 +1,6 @@
+tests/
+docs/
+.venv/
+deploy/
+*.pptx
+*.db
